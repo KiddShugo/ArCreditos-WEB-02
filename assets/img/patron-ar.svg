@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="560" viewBox="0 0 560 560">
+  <defs>
+    <!-- la moneda AR redibujada a partir de logo-ar-creditos.svg (radio 318 → ~46 px) -->
+    <path id="arriba" d="M0,224 A224,224 0 1 1 0,-224 A224,224 0 1 1 0,224"/>
+    <path id="abajo" d="M-252,0 A252,252 0 0 0 252,0"/>
+    <path id="estrella" d="M0,-12 L3.5,-3.5 L12,0 L3.5,3.5 L0,12 L-3.5,3.5 L-12,0 L-3.5,-3.5Z"/>
+    <g id="moneda" transform="scale(.145)" fill="#fff" stroke="#fff">
+      <circle r="312" fill="none" stroke-width="10"/>
+      <circle r="284" fill="none" stroke-width="11"/>
+      <circle r="194" fill="none" stroke-width="9"/>
+      <g stroke="none" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+        <text font-size="40"><textPath xlink:href="#arriba" href="#arriba" startOffset="50%" text-anchor="middle" textLength="930" lengthAdjust="spacing">SISTEMA FINANCIERO DE PAGO DIARIO</textPath></text>
+        <text font-size="40"><textPath xlink:href="#abajo" href="#abajo" startOffset="50%" text-anchor="middle" textLength="330" lengthAdjust="spacing">AR CREDITOS</textPath></text>
+        <text y="62" font-size="172" text-anchor="middle" letter-spacing="-2">AR</text>
+        <use xlink:href="#estrella" href="#estrella" transform="translate(-184 154)"/>
+        <use xlink:href="#estrella" href="#estrella" transform="translate(184 154)"/>
+      </g>
+    </g>
+  </defs>
+  <!-- 16 monedas en una grilla desordenada: cada una con su inclinación y su tamaño, el mosaico empalma sin cortes -->
+  <g opacity=".075">
+    <use xlink:href="#moneda" href="#moneda" transform="translate(76 70) rotate(-18) scale(1.05)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(214 88) rotate(9) scale(.92)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(348 62) rotate(-27)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(488 84) rotate(-6) scale(.96)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(62 214) rotate(14) scale(.94)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(196 230) rotate(-22) scale(1.08)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(342 204) rotate(4) scale(.9)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(478 232) rotate(-15) scale(1.04)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(84 358) rotate(-9) scale(1.02)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(222 342) rotate(18) scale(.95)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(358 370) rotate(-31) scale(1.06)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(494 352) rotate(7) scale(.9)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(66 494) rotate(21) scale(.92)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(204 482) rotate(-12)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(338 500) rotate(11) scale(.97)"/>
+    <use xlink:href="#moneda" href="#moneda" transform="translate(482 490) rotate(-24) scale(1.03)"/>
+  </g>
+</svg>

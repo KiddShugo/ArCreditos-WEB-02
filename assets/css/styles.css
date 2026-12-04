@@ -414,3 +414,10 @@ footer.closing:not(:has(.closing__cta)) > .wrap { height: auto; grid-template-ro
 .hero__text .btn-row .btn--primary { height: 64px; padding-inline: var(--s-7); font-size: 19px; letter-spacing: .06em; }
 .hero__text .btn-row .btn--primary .m-arrow { width: 14px; height: 14px; }
 @media (max-width: 639px) { .hero__text .btn-row .btn--primary { height: 56px; font-size: 17px; width: 100%; } }
+
+/* Fondo de las secciones oscuras: monedas AR repartidas (assets/img/patron-ar.svg), tenues para que el contenido se lea encima */
+.ground-inverse {
+  background-image: url("../img/patron-ar.svg");
+  background-size: 560px 560px;
+  background-repeat: repeat;
+}
